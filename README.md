@@ -1,5 +1,14 @@
 # Changelog
 
+## V0.1.1
+
+### Major features
+* Items and campfire
+* Music
+
+### Minor features
+* Performance improvements
+
 ## V0.1.0
 
 ### Major features
