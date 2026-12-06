@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.1.2
+* Storms you can see from far away, with rain, thunder and stronger wind.
+* Mountain ranges that rise into the clouds.
+* Campsites with props you can push.
+* Forest floor: leaf patches, fallen logs and twigs.
+* Red deer that roam, notice you and run off.
+* The wendigo: peeks at you from behind trees and stalks you.
+* Physics: proper ground to walk on, jumping, sliding, and solid trunks.
+* Flashlight, batteries to pick up, and campfires that burn.
+* Sounds: brushing through plants, sliding, more music.
+* Engine: animated models, spot lights, a slight glow on bright things, a profiler, and up to 1024 textures instead of 128.
+* Faster: startup goes from about 24 s to 9 s, and storms cost about half as much to draw.
+* Fixes: the map animation playing the music several times over, grainy ground textures, rare crashes at startup.
+
 ## V0.1.1
 
 ### Major features
