@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.1.3
+* Caves: cave entrances lead down into tunnels, chambers and shafts, with rock formations to find and pools of water, some with waterfalls.
+* Eyes adapt to the dark underground, and the flashlight now casts shadows.
+* Cave sound: footsteps on stone, rooms that echo, and waterfalls you can hear around corners.
+* Tree felling: chop down trees, which fall realistically and can knock down others; chop fallen ones into logs.
+* Build mode (B): place walls, floors, roofs, stairs and furniture from logs, planks or bricks; destroy mode (X).
+* Saving and loading: a main menu with 8 save slots; F5 to save or load in game.
+* Clock: hold K to see the time.
+* Automatic updates: the main menu offers new versions and installs them.
+* F8 saves a screenshot.
+* Fixes: lake water showing in caves.
+
 ## v0.1.2
 * Storms you can see from far away, with rain, thunder and stronger wind.
 * Mountain ranges that rise into the clouds.
